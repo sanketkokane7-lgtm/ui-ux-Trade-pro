@@ -26,3 +26,10 @@ export type Portfolio = {
   holdings: Holding[];
   tradeHistory: Trade[];
 };
+
+export type PnLSummary = {
+  portfolioValue: number;
+  unrealized: number;
+  realized: number;
+  total: number;
+};

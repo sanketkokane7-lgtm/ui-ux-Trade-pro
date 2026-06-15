@@ -164,3 +164,12 @@ export const saveStrategyConfig = async (
     { merge: true }
   );
 };
+
+export const updateUserDocument = async (
+  uid: string,
+  data: any
+) => {
+  const ref = doc(db, "users", uid);
+  await updateDoc(ref, data);
+};
+
